@@ -25,7 +25,7 @@ Sebelum menginstal atau membangun `mscli`, pastikan sistem Anda memenuhi prasyar
 1. Kloning repositori:
 
 ```bash
-git clone https://github.com/<username>/mscli.git
+git clone https://github.com/kateKateline/mscli.git
 cd mscli
 ```
 
