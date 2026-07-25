@@ -1,6 +1,12 @@
 # mscli
 
-`mscli` adalah pemutar musik berbasis Command Line Interface (CLI) yang ditujukan untuk memutar lagu dan menampilkan antarmuka terminal sederhana. Saat ini proyek ini belum selesai, sehingga sebagian fitur masih dalam pengembangan dan beberapa fungsi dapat berubah.
+`mscli` adalah pemutar musik berbasis Command Line Interface (CLI) yang ditujukan untuk memutar lagu dan menampilkan antarmuka terminal sederhana. Proyek ini masih dalam tahap pengembangan dan belum selesai, sehingga sebagian fitur belum tersedia dan beberapa fungsi dapat berubah.
+
+## Preview saat dijalankan
+
+![Preview mscli](assets/preview.png)
+
+Gambar di atas merupakan tampilan prototipe saat `mscli` dijalankan di terminal.
 
 ## Fitur utama
 
